@@ -1,3 +1,6 @@
+> Next.js도 module css를 지원하기 때문에, 
+> 아래와 같이 세팅 후 client server 재실행하면 module scss 사용 가능하다.
+
 
 ## Install
 
